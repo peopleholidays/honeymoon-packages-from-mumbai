@@ -4,6 +4,8 @@
 
 People Holidays plans personalised honeymoon packages from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station and we have been in travel since 2000. Every honeymoon is planned around your dates and your interests as a couple.
 
+[Browse honeymoon packages from Mumbai](https://www.peopleholidays.in/categories/honeymoon)
+
 ## Honeymoon destinations we plan
 
 * Europe
@@ -91,4 +93,4 @@ Yes. We plan combinations such as Singapore with Bali and Kuala Lumpur with Lang
 It depends on the destination. See the season list above. We confirm the best dates for your travel month.
 
 ### Do you plan honeymoons for couples from Mulund, Thane and Navi Mumbai?
-Yes. People Holidays plans honeymoons for couples from Mulund and Thane and Navi Mumbai and Powai and the nearby areas. Our office is
+Yes. We plan honeymoons for couples from Mulund, Thane, Navi Mumbai, Powai and nearby areas. Our office is on the first floor of Kapeesh Mall in Mulund West, near Mulund Railway Station.
