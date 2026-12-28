@@ -21,6 +21,15 @@ People Holidays plans personalised honeymoon packages from Mumbai. We are a prem
 * Andaman
 * Kerala
 
+## Which island suits your honeymoon?
+
+Choose one day you would both love, then compare what it takes to make that day happen.
+
+| Decision | What to compare | From the People Holidays blog |
+|---|---|---|
+| A quiet resort stay or days out exploring | Sketch a beach day and a sightseeing day. Check what the resort includes and how much time you’ll spend in transfers. | [Mauritius or the Maldives?](https://peopleholidaysmumbai.blogspot.com/2026/07/mauritius-vs-maldives-honeymoon-comparison.html) |
+| A peaceful beach or a livelier neighbourhood | Pick a beach and an evening activity, then check how far each is from the hotel. | [Phu Quoc or Bali?](https://peopleholidaysmumbai.blogspot.com/2026/08/the-quiet-shift-why-premium-indian-travellers-are-choosing-phu-quoc-over-bali.html) |
+
 ## What is included in our honeymoon planning
 
 * Hotel stays planned for couples
