@@ -1,8 +1,6 @@
 # Honeymoon Packages from Mumbai
 
-### Premium Personalised Honeymoon Holidays by People Holidays in Mulund West Mumbai
-
-People Holidays plans personalised honeymoon packages from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station and we have been in travel since 2000. Every honeymoon is planned around your dates and your interests as a couple.
+People Holidays plans customised honeymoons from Mulund West, Mumbai. Our team has worked in travel since 2000. Start with how soon after the wedding you can leave and what you want the first full day to feel like.
 
 [Browse honeymoon packages from Mumbai](https://www.peopleholidays.in/categories/honeymoon)
 
@@ -39,7 +37,18 @@ Choose one day you would both love, then compare what it takes to make that day 
 
 ## Two destinations in one honeymoon
 
-Many couples combine two places in one trip. We plan combinations such as Singapore with Bali and Kuala Lumpur with Langkawi.
+For seven nights, ask for one quote with a single hotel and another with a three-night and four-night split. Check the actual door-to-door travel time on the day you move.
+
+| Combination | A question for both of you |
+|---|---|
+| Singapore and Bali | Would you enjoy three city nights followed by four island nights if the transfer takes most of a day? |
+| Kuala Lumpur and Langkawi | Would you prefer a late start after the wedding or an early flight to gain another beach afternoon? |
+
+**Example enquiry**
+
+> We can leave Mumbai two days after our wedding and have seven nights away. We want two full beach days and one special dinner. Please compare one resort with a city and beach combination, including baggage, transfers and meals.
+
+[Send your enquiry privately](https://www.peopleholidays.in/contact-us)
 
 ## Best time for a honeymoon by destination
 
