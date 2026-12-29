@@ -10,11 +10,29 @@ People Holidays in Mulund West, Mumbai, plans honeymoons in India and abroad. [B
 |---|---|---|
 | 4 days, 3 nights | [Almaty](https://www.peopleholidays.in/packages/almaty-honey-moon-specials) | The second day is for the resort and the third combines city and mountain visits. Would you prefer another day for the city? |
 | 5 days, 4 nights | [Andaman](https://www.peopleholidays.in/packages/andaman-highlights) | Check how much of your Havelock stay is free between the two ferry journeys. |
-| 6 days, 5 nights | [Kerala](https://www.peopleholidays.in/packages/kerala-honeymoon) | Compare the days in Munnar with the houseboat stay in Alleppey. Ask about the cabin, meals and time on the water. |
+| 6 days, 5 nights | [Kerala](https://www.peopleholidays.in/packages/kerala-honeymoon) | The detailed itinerary lists a lakeview hotel room and a one-hour motorboat ride in Alleppey. If you want to sleep on a houseboat, ask for a separate quote. |
 | 6 days, 5 nights | [Singapore and Bintan](https://www.peopleholidays.in/packages/singapore-bintan-island-escape-6d) | Day five is free on Bintan. The last day combines the ferry and airport transfer. Ask for a backup plan if the ferry runs late. |
 | 9 days, 8 nights | [Singapore and Bali](https://www.peopleholidays.in/packages/singapore-bali-island-honeymoon-9d) | The flight to Bali is on day five. If you want two free mornings there, decide which excursions you would move. |
 
 For [Greece, Switzerland or Italy](https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai), start with the number of nights in each town. A three-night stay gives you two full days together before the next checkout.
+
+## Which honeymoon suits our travel month?
+
+For a beach morning on Havelock, compare the ferry times first. For two mornings in the hills without packing, look at the three consecutive nights in Munnar. Both of these routes involve two changes of accommodation.
+
+| Travel month | Andaman Highlights, 4 nights | Kerala Honeymoon, 5 nights |
+|---|---|---|
+| December to February | If the beach is the main reason for going, consider adding a second Havelock night. The published trip returns to Port Blair the day after arrival on Havelock. | Plan a morning in the tea hills and keep an afternoon free in Munnar. Check the last boat time in Alleppey before choosing your pickup. |
+| March to May | For a short break after the wedding, check whether the morning ferry on day 3 leaves enough time for the beach and a rest. | If you prefer cooler mornings, put longer walks early in the day and allow for heat and humidity near the coast. |
+| June to September | During the monsoon, ask what happens if a sailing or beach excursion changes. Keep the last night in Port Blair before your flight. | If you want a rainy hill stay, choose a room you would enjoy spending an afternoon in. Ask which viewpoints can be rescheduled and check road conditions before travel. |
+| October and November | Check the sailing times for your week before adding another island. Leave a spare half-day if a particular water activity is important. | Allow for rain during the northeast monsoon. Confirm an alternative to the boat ride if conditions change. |
+
+### How much time will we spend getting there?
+
+- **Andaman** — Two nights in Port Blair, one on Havelock and one back in Port Blair. [Makruzz estimates about 90 minutes](https://blog.makruzz.com/how-to-book-a-ferry-from-port-blair-to-havelock-online) for the outward crossing. Allow extra time for hotel pickups, reporting and boarding in both directions.
+- **Kerala** — One night in Kochi, three in Munnar and one in Alleppey. Allow roughly four hours for the Kochi to Munnar drive as a planning estimate, plus time for waterfall stops. Ask for the separate driving time from Munnar to Alleppey before deciding when to take the boat.
+
+Compare the hours from hotel checkout to the next check-in. A shorter ferry ride can still take up much of a morning. These are planning estimates. Check your specific transfers and the [seasonal climate in Kerala](https://www.keralatourism.org/faq/what-is-the-climate-of-kerala) before fixing the dates.
 
 ## Which island suits your honeymoon?
 
